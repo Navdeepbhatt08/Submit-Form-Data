@@ -9,7 +9,8 @@ export default function LoginForm() {
         e.preventDefault();
         console.log('Email:', email);
         console.log('Password:', password);
-        // Add your sign-in logic here
+        setEmail("");
+        setPassword("");
     };
 
     return (
